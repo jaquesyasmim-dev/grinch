@@ -1,0 +1,216 @@
+* {
+    margin: 0px;
+    padding: 2px;
+    background-color: #72c449;
+}
+h1{
+    font-size: 40px;
+    color: #a60d02;
+}
+#conteiner{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.item {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+}
+#img1{
+    display: flex;
+    max-width:  400px;
+}
+#img2{
+    display: flex;
+    max-width:  400px;
+}
+#img3{
+    display: flex;
+    max-width:  400px;
+}
+#img4{
+    display: flex;
+    max-width:  400px;
+}
+#img5{
+    display: flex;
+    max-width:  400px;
+}
+#img6{
+    display: flex;
+    max-width:  400px;
+}
+#img7{
+    display: flex;
+    max-width:  400px;
+}
+#img8{
+    display: flex;
+    max-width:  400px;
+}
+#img9{
+    display: flex;
+    max-width:  400px;
+}
+#img10{
+    display: flex;
+    max-width:  400px;
+}
+#img11{
+    display: flex;
+    max-width:  400px;
+}
+#img12{
+    display: flex;
+    max-width:  400px;
+}
+#img13{
+    display: flex;
+    max-width:  400px;
+}
+#img14{
+    display: flex;
+    max-width:  400px;
+}
+#img15{
+    display: flex;
+    max-width:  400px;
+}
+#img16{
+    display: flex;
+    max-width:  400px;
+}
+#img17{
+    display: flex;
+    max-width:  400px;
+}
+#img18{
+    display: flex;
+    max-width:  400px;
+}
+#img19{
+    display: flex;
+    max-width:  400px;
+}
+#img20{
+    display: flex;
+    max-width:  400px;
+}
+#img21{
+    display: flex;
+    max-width:  400px;
+}
+#img22{
+    display: flex;
+    max-width:  400px;
+}
+  @media screen and (max-width: 500px) {
+    * {
+    margin: 0px;
+    padding: 2px;
+    background-color: #72c449;
+}
+h1{
+    font-size: 20px;
+    color: #a60d02;
+}
+#conteiner{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.item {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+}
+#img1{
+    display: flex;
+    max-width:  200px;
+}
+#img2{
+    display: flex;
+    max-width:  200px;
+}
+#img3{
+    display: flex;
+    max-width:  200px;
+}
+#img4{
+    display: flex;
+    max-width:  200px;
+}
+#img5{
+    display: flex;
+    max-width:  200px;
+}
+#img6{
+    display: flex;
+    max-width:  200px;
+}
+#img7{
+    display: flex;
+    max-width:  200px;
+}
+#img8{
+    display: flex;
+    max-width:  200px;
+}
+#img9{
+    display: flex;
+    max-width:  200px;
+}
+#img10{
+    display: flex;
+    max-width:  200px;
+}
+#img11{
+    display: flex;
+    max-width:  200px;
+}
+#img12{
+    display: flex;
+    max-width:  200px;
+}
+#img13{
+    display: flex;
+    max-width:  200px;
+}
+#img14{
+    display: flex;
+    max-width:  200px;
+}
+#img15{
+    display: flex;
+    max-width:  200px;
+}
+#img16{
+    display: flex;
+    max-width:  200px;
+}
+#img17{
+    display: flex;
+    max-width:  200px;
+}
+#img18{
+    display: flex;
+    max-width:  200px;
+}
+#img19{
+    display: flex;
+    max-width:  200px;
+}
+#img20{
+    display: flex;
+    max-width:  200px;
+}
+#img21{
+    display: flex;
+    max-width:  200px;
+}
+#img22{
+    display: flex;
+    max-width:  200px;
+}
+  }
